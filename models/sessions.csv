@@ -47467,3 +47467,58 @@ b1c34e96-6f7a-47f3-927e-e132d18bf897,2026-12-07 22:55:35,2026-12-07 23:04:35,mob
 823269bf-a6e8-4a71-9aef-502a8147e0d7,2026-12-07 21:27:43,2026-12-07 21:30:43,desktop,edge,8,paid,paid search,google,"{'visit_id': '823269bf-a6e8-4a71-9aef-502a8147e0d7', 'utm_campaign': 'google_campaign_7', 'utm_keyword': 'google_keyword_2'}"
 4849639d-1b8a-460f-bc4f-5a9943d855a3,2026-12-07 04:50:58,2026-12-07 05:05:58,desktop,safari,7,unknown,unknown,unknown,
 2ef39554-1410-461a-a7e8-df4fbe9e396e,2026-12-07 00:16:49,2026-12-07 00:37:49,desktop,chrome,9,paid,paid search,bing,"{'visit_id': '2ef39554-1410-461a-a7e8-df4fbe9e396e', 'utm_campaign': 'bing_campaign_3', 'utm_keyword': 'bing_keyword_10'}"
+91b53f3e-05c5-4bd6-9a18-f5cea1cce929,2026-12-08 16:25:20,2026-12-08 16:45:20,mobile,mobile safari,5,unpaid,direct,direct,
+7e0e9c7e-4b4f-436b-9580-c4f963d0ab41,2026-12-08 11:28:20,2026-12-08 11:30:20,mobile,mobile safari,8,paid,paid search,google,"{'visit_id': '7e0e9c7e-4b4f-436b-9580-c4f963d0ab41', 'utm_campaign': 'google_campaign_4', 'utm_keyword': 'google_keyword_10'}"
+5a9ec19b-4374-4885-a795-ddcfb620b283,2026-12-08 20:27:27,2026-12-08 20:36:27,desktop,edge,10,unpaid,organic social,facebook,
+5bb1d332-08fb-4de5-b0f3-cbd29b63357a,2026-12-08 17:48:57,2026-12-08 18:14:57,mobile,mobile safari,10,unpaid,direct,direct,
+2660bd35-f635-4dba-ab02-cdb491ac8243,2026-12-08 12:54:31,2026-12-08 13:16:31,desktop,chrome,5,unpaid,organic search,google,
+e3d8f976-7cb4-4a73-9fdc-67292de575c0,2026-12-08 15:59:07,2026-12-08 16:22:07,mobile,mobile chrome,1,unpaid,referral,website1.com,
+5495de53-cce0-453d-81e2-9aef65ba9b29,2026-12-08 12:37:22,2026-12-08 12:50:22,mobile,mobile safari,9,unpaid,direct,direct,
+241be98e-6dbc-49b8-9eb3-4d15a20f572a,2026-12-08 02:39:22,2026-12-08 02:45:22,desktop,edge,2,unpaid,organic search,google,
+f3f1ac08-4eb7-4a56-9511-d0037a9321d3,2026-12-08 08:22:44,2026-12-08 08:28:44,desktop,edge,7,unpaid,organic search,google,
+3dad08ab-382a-4799-91ad-a7daefaf003a,2026-12-08 23:47:53,2026-12-09 00:13:53,desktop,safari,7,paid,paid search,google,"{'visit_id': '3dad08ab-382a-4799-91ad-a7daefaf003a', 'utm_campaign': 'google_campaign_10', 'utm_keyword': 'google_keyword_1'}"
+b4d7e0c0-e2a5-411a-ab26-c7963dc0f63e,2026-12-08 22:23:34,2026-12-08 22:50:34,mobile,mobile safari,5,paid,paid social,instagram,"{'visit_id': 'b4d7e0c0-e2a5-411a-ab26-c7963dc0f63e', 'utm_campaign': None, 'utm_keyword': None}"
+fde8e36d-8dac-46d0-8060-060aa0c50cf2,2026-12-08 23:04:24,2026-12-08 23:14:24,mobile,mobile chrome,4,unknown,unknown,unknown,
+ceb25a96-0790-4fe6-9687-634983e3b818,2026-12-08 02:44:58,2026-12-08 02:57:58,mobile,mobile chrome,6,paid,paid social,tiktok,"{'visit_id': 'ceb25a96-0790-4fe6-9687-634983e3b818', 'utm_campaign': None, 'utm_keyword': None}"
+50008133-58be-409e-ac15-eeda952dddc5,2026-12-08 09:02:24,2026-12-08 09:30:24,mobile,mobile safari,10,unknown,unknown,unknown,
+3139207c-bbf3-4124-8cf7-e4f85380a704,2026-12-08 04:54:35,2026-12-08 04:55:35,mobile,mobile safari,6,unpaid,direct,direct,
+3070e701-1bd5-4486-9f9d-a313c0ce9ba4,2026-12-08 20:46:19,2026-12-08 21:10:19,mobile,mobile chrome,5,unknown,unknown,unknown,
+5697e1ea-d98f-431d-9289-e9421dd284c6,2026-12-08 14:05:17,2026-12-08 14:06:17,desktop,safari,6,unknown,unknown,unknown,
+073073f2-29c3-4c06-a824-9471c2e0de71,2026-12-08 13:06:51,2026-12-08 13:14:51,desktop,safari,5,unpaid,referral,website4.com,
+5a787f92-82fd-4cd0-b7be-aba9eca430f5,2026-12-08 21:40:28,2026-12-08 21:49:28,mobile,mobile chrome,8,unpaid,direct,direct,
+bde2c9e4-4a98-4559-852b-6d89e1ac803f,2026-12-08 15:41:12,2026-12-08 15:53:12,mobile,mobile chrome,4,unpaid,direct,direct,
+ed063f56-229f-4125-bc43-51ba22c96a74,2026-12-08 10:49:07,2026-12-08 11:19:07,mobile,mobile safari,5,paid,paid search,google,"{'visit_id': 'ed063f56-229f-4125-bc43-51ba22c96a74', 'utm_campaign': 'google_campaign_3', 'utm_keyword': 'google_keyword_1'}"
+b995170b-0ba6-403e-8792-75565fab6276,2026-12-08 13:38:50,2026-12-08 13:40:50,mobile,mobile chrome,10,unpaid,referral,website2.com,
+02abba79-20cb-42c4-967f-d232bdc6325f,2026-12-08 20:48:22,2026-12-08 21:11:22,mobile,mobile safari,1,paid,paid social,twitter,"{'visit_id': '02abba79-20cb-42c4-967f-d232bdc6325f', 'utm_campaign': None, 'utm_keyword': None}"
+824cc9bd-0a15-4ef1-9cc8-66d52bc3a3f8,2026-12-08 07:53:58,2026-12-08 08:04:58,desktop,safari,6,unpaid,organic social,reddit,
+ef6db5a2-1f5e-4f95-a63f-2171140f0154,2026-12-08 10:34:23,2026-12-08 10:56:23,mobile,mobile chrome,4,paid,paid social,tiktok,"{'visit_id': 'ef6db5a2-1f5e-4f95-a63f-2171140f0154', 'utm_campaign': None, 'utm_keyword': None}"
+5c94789f-97c9-4605-b2a3-59b68bc826a1,2026-12-08 03:50:49,2026-12-08 03:55:49,desktop,edge,9,unpaid,direct,direct,
+7c361e7b-6194-412e-afaa-c46de60759b7,2026-12-08 20:11:39,2026-12-08 20:35:39,desktop,chrome,7,unpaid,organic search,google,
+4cf9e1e9-a613-428d-a6b4-f4be7965ffd4,2026-12-08 17:40:40,2026-12-08 17:45:40,desktop,safari,8,unpaid,direct,direct,
+dbd2b515-aad8-4331-b73e-fc6945b9a820,2026-12-08 07:13:33,2026-12-08 07:31:33,mobile,mobile chrome,8,unpaid,direct,direct,
+ba2e7b54-29f0-4126-bd18-fa6b0800daf1,2026-12-08 21:58:21,2026-12-08 22:27:21,mobile,mobile safari,7,paid,paid social,facebook,"{'visit_id': 'ba2e7b54-29f0-4126-bd18-fa6b0800daf1', 'utm_campaign': None, 'utm_keyword': None}"
+a9cedc58-4d22-4260-9a36-59efe8589bfc,2026-12-08 13:46:45,2026-12-08 14:05:45,mobile,mobile safari,7,paid,paid search,yahoo,"{'visit_id': 'a9cedc58-4d22-4260-9a36-59efe8589bfc', 'utm_campaign': 'yahoo_campaign_1', 'utm_keyword': 'yahoo_keyword_7'}"
+759e53d6-7869-47cf-96d5-98e0e84c580f,2026-12-08 20:31:32,2026-12-08 20:58:32,mobile,mobile safari,6,paid,paid search,google,"{'visit_id': '759e53d6-7869-47cf-96d5-98e0e84c580f', 'utm_campaign': 'google_campaign_6', 'utm_keyword': 'google_keyword_8'}"
+40f10aa5-a654-4966-ba59-9c524de7e750,2026-12-08 02:09:23,2026-12-08 02:17:23,mobile,mobile chrome,7,unpaid,organic search,google,
+980cdbf8-4a33-489d-8a6b-b59f39300f64,2026-12-08 00:07:53,2026-12-08 00:14:53,mobile,mobile safari,5,unpaid,organic search,google,
+933bf999-f2dc-46f2-adcc-eaef4f5f47f8,2026-12-08 07:39:09,2026-12-08 08:06:09,desktop,safari,2,paid,paid social,facebook,"{'visit_id': '933bf999-f2dc-46f2-adcc-eaef4f5f47f8', 'utm_campaign': None, 'utm_keyword': None}"
+57162da2-9452-4249-a55b-f87596f1d440,2026-12-08 01:23:42,2026-12-08 01:47:42,desktop,edge,4,paid,paid search,google,"{'visit_id': '57162da2-9452-4249-a55b-f87596f1d440', 'utm_campaign': 'google_campaign_4', 'utm_keyword': 'google_keyword_4'}"
+cb019b75-0954-4d5f-85b9-da23867a7161,2026-12-08 01:56:26,2026-12-08 01:57:26,desktop,chrome,9,paid,paid social,facebook,"{'visit_id': 'cb019b75-0954-4d5f-85b9-da23867a7161', 'utm_campaign': None, 'utm_keyword': None}"
+db0c8f1e-4992-454a-bb32-f35116452ee5,2026-12-08 05:42:42,2026-12-08 06:04:42,mobile,mobile safari,1,paid,paid social,reddit,"{'visit_id': 'db0c8f1e-4992-454a-bb32-f35116452ee5', 'utm_campaign': None, 'utm_keyword': None}"
+e4279b5b-6111-40c8-a754-2063ac97ea78,2026-12-08 12:17:12,2026-12-08 12:29:12,desktop,edge,3,unpaid,organic search,google,
+f3b5cfe4-6439-4751-87f8-221582c54b1e,2026-12-08 15:48:39,2026-12-08 16:04:39,mobile,mobile safari,1,paid,paid social,twitter,"{'visit_id': 'f3b5cfe4-6439-4751-87f8-221582c54b1e', 'utm_campaign': None, 'utm_keyword': None}"
+778f4483-81c1-4ec9-b009-3b6195f41a88,2026-12-08 11:29:48,2026-12-08 11:37:48,mobile,mobile safari,5,paid,paid search,google,"{'visit_id': '778f4483-81c1-4ec9-b009-3b6195f41a88', 'utm_campaign': 'google_campaign_1', 'utm_keyword': 'google_keyword_8'}"
+a8b6c038-b5fe-4d7f-9339-b9e3d601ff26,2026-12-08 16:06:31,2026-12-08 16:10:31,mobile,mobile chrome,8,unpaid,organic search,google,
+7de749b8-5333-406c-a9e0-4b2bcf571984,2026-12-08 18:43:09,2026-12-08 18:55:09,desktop,safari,5,paid,paid social,instagram,"{'visit_id': '7de749b8-5333-406c-a9e0-4b2bcf571984', 'utm_campaign': None, 'utm_keyword': None}"
+3a96896a-1bc6-4361-81e4-990f1cc7047f,2026-12-08 03:27:17,2026-12-08 03:39:17,desktop,chrome,2,unpaid,organic search,google,
+b3d2408d-3814-4e67-9d34-8eb7c300519e,2026-12-08 03:43:33,2026-12-08 04:07:33,mobile,mobile chrome,10,unpaid,direct,direct,
+6373621d-2e5f-4c6a-9697-05092c047201,2026-12-08 20:12:49,2026-12-08 20:40:49,desktop,edge,5,paid,paid search,bing,"{'visit_id': '6373621d-2e5f-4c6a-9697-05092c047201', 'utm_campaign': 'bing_campaign_8', 'utm_keyword': 'bing_keyword_10'}"
+188e23e6-2771-44b8-8914-beed89253957,2026-12-08 02:02:03,2026-12-08 02:26:03,desktop,chrome,6,paid,paid search,google,"{'visit_id': '188e23e6-2771-44b8-8914-beed89253957', 'utm_campaign': 'google_campaign_3', 'utm_keyword': 'google_keyword_1'}"
+76b4bab8-9f62-4eea-978f-3babe6144c01,2026-12-08 06:04:39,2026-12-08 06:21:39,desktop,safari,9,paid,paid social,facebook,"{'visit_id': '76b4bab8-9f62-4eea-978f-3babe6144c01', 'utm_campaign': None, 'utm_keyword': None}"
+1183d20c-9b59-4e12-917b-585487bef894,2026-12-08 02:42:24,2026-12-08 03:10:24,desktop,edge,5,unpaid,organic search,google,
+aaef8088-3f36-4652-b6d8-72d2f7575c8e,2026-12-08 23:12:45,2026-12-08 23:35:45,desktop,safari,7,unknown,unknown,unknown,
+89dddbd3-acb2-4777-9567-7171faa8f7cc,2026-12-08 00:24:46,2026-12-08 00:36:46,desktop,edge,8,paid,paid social,instagram,"{'visit_id': '89dddbd3-acb2-4777-9567-7171faa8f7cc', 'utm_campaign': None, 'utm_keyword': None}"
+6c9c9794-31bb-491d-873d-b4f593d469c4,2026-12-08 01:41:05,2026-12-08 02:09:05,mobile,mobile chrome,8,unpaid,referral,website4.com,
+6e023470-6869-4313-8a66-5964c8d13a57,2026-12-08 05:23:16,2026-12-08 05:43:16,desktop,safari,9,unpaid,organic search,bing,
+42c2b043-2c1d-478b-a966-9b2b9bb40af7,2026-12-08 13:55:43,2026-12-08 14:07:43,mobile,mobile safari,5,unpaid,organic search,google,
+d600ebfe-da30-4ba5-b44d-8791e0dc5505,2026-12-08 09:11:08,2026-12-08 09:13:08,mobile,mobile safari,9,unpaid,organic social,instagram,
